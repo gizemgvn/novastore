@@ -1,0 +1,59 @@
+
+body {
+  background-color: #f4f6fa;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #17243b !important;
+}
+
+.navbar-brand {
+  font-size: 25px;
+  letter-spacing: 1px;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.stat-card {
+  border-left: 4px solid #2563eb;
+}
+
+.stat-card h2 {
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.form-control {
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.btn {
+  border-radius: 7px;
+}
+
+.table th {
+  font-size: 14px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.table td {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+footer {
+  font-size: 13px;
+}
